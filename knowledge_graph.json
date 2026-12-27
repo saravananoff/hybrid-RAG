@@ -1,0 +1,767 @@
+[
+  [
+    "Tamil Nadu",
+    "HAS_SCHEME",
+    "Assistance to the farmers for quality seed production"
+  ],
+  [
+    "Assistance to the farmers for quality seed production",
+    "OFFERS_BENEFITS",
+    "Incentive for all seeds produced by farmers"
+  ],
+  [
+    "Assistance to the farmers for quality seed production",
+    "ELIGIBILITY",
+    "All farmers who produce and supply seeds on Contract basis"
+  ],
+  [
+    "Assistance to the farmers for quality seed production",
+    "CONTACT",
+    "Assistant Agricultural officer at the Village Level"
+  ],
+  [
+    "Assistance to the farmers for quality seed production",
+    "CONTACT",
+    "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+  ],
+  [
+    "Assistance to the farmers for quality seed production",
+    "CONTACT",
+    "The Assistant Director of Agriculture at the Block Level"
+  ],
+  [
+    "Assistance to the farmers for quality seed production",
+    "CONTACT",
+    "The Joint Director of Agriculture at the District Level"
+  ],
+  [
+    "Tamil Nadu",
+    "HAS_SCHEME",
+    "Assistance to farmers for increasing the crop productivity"
+  ],
+  [
+    "Assistance to farmers for increasing the crop productivity",
+    "HAS_SCHEME",
+    "Cereals Development Programme - Paddy"
+  ],
+  [
+    "Cereals Development Programme - Paddy",
+    "OFFERS_BENEFITS",
+    "Subsidy of Rs.5 per kg of paddy seeds"
+  ],
+  [
+    "Cereals Development Programme - Paddy",
+    "ELIGIBILITY",
+    "All farmers are eligible, preference to Small/Marginal women farmers and SC/ST"
+  ],
+  [
+    "Cereals Development Programme - Paddy",
+    "CONTACT",
+    "Assistant Agricultural officer at the Village Level"
+  ],
+  [
+    "Cereals Development Programme - Paddy",
+    "CONTACT",
+    "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+  ],
+  [
+    "Assistance to farmers for increasing the crop productivity",
+    "HAS_SCHEME",
+    "Demonstrations on System of Rice Intensification"
+  ],
+  [
+    "Demonstrations on System of Rice Intensification",
+    "OFFERS_BENEFITS",
+    "Assistance for improved seed, Conoweeder, Marker, Bio fertilizers and Micro Nutrient Mixture - Subsidy of Rs 3000 per demonstration"
+  ],
+  [
+    "Demonstrations on System of Rice Intensification",
+    "ELIGIBILITY",
+    "In operation in all districts except specified ones"
+  ],
+  [
+    "Demonstrations on System of Rice Intensification",
+    "CONTACT",
+    "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+  ],
+  [
+    "Assistance to farmers for increasing the crop productivity",
+    "HAS_SCHEME",
+    "Integrated Pest Management Demonstration cum Training"
+  ],
+  [
+    "Integrated Pest Management Demonstration cum Training",
+    "OFFERS_BENEFITS",
+    "A lumpsum provision of Rs.17,000 includes Honorarium, Training material and conduct of field days"
+  ],
+  [
+    "Integrated Pest Management Demonstration cum Training",
+    "CONTACT",
+    "The Assistant Director of Agriculture at the Block Level"
+  ],
+  [
+    "Integrated Pest Management Demonstration cum Training",
+    "CONTACT",
+    "The Joint Director of Agriculture at the District Level"
+  ],
+  [
+    "Tamil Nadu",
+    "HAS_SCHEME",
+    "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)"
+  ],
+  [
+    "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)",
+    "OFFERS_BENEFITS",
+    "100% subsidy (or) Rs.6,000/- for Paddy SRI"
+  ],
+  [
+    "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)",
+    "ELIGIBILITY",
+    "All farmers through Water Users’ Association in respective phases"
+  ],
+  [
+    "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)",
+    "CONTACT",
+    "Assistant Agricultural officer at the Village Level"
+  ],
+  [
+    "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)",
+    "CONTACT",
+    "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+  ],
+  [
+    "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)",
+    "CONTACT",
+    "The Assistant Director of Agriculture at the Block Level"
+  ],
+  [
+    "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)",
+    "CONTACT",
+    "The Joint Director of Agriculture at the District Level"
+  ],
+  [
+    "Tamil Nadu",
+    "HAS_SCHEME",
+    "Seed Village Scheme"
+  ],
+  [
+    "Seed Village Scheme",
+    "OFFERS_BENEFITS",
+    "Distribution of Foundation / Certified seeds of Paddy at 50% cost"
+  ],
+  [
+    "Seed Village Scheme",
+    "ELIGIBILITY",
+    "All farmers willing to produce quality seeds from their lands"
+  ],
+  [
+    "Seed Village Scheme",
+    "CONTACT",
+    "Assistant Agricultural officer at the Village Level"
+  ],
+  [
+    "Seed Village Scheme",
+    "CONTACT",
+    "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+  ],
+  [
+    "Seed Village Scheme",
+    "CONTACT",
+    "The Assistant Director of Agriculture at the Block Level"
+  ],
+  [
+    "Seed Village Scheme",
+    "CONTACT",
+    "The Joint Director of Agriculture at the District Level"
+  ],
+  [
+    "Tamil Nadu",
+    "HAS_SCHEME",
+    "National food security mission rice"
+  ],
+  [
+    "National food security mission rice",
+    "OFFERS_BENEFITS",
+    "Inputs for the Demonstration on improved package of practice @ Rs.2500/- Demo of 0.4 ha or 50% cost"
+  ],
+  [
+    "Tamil Nadu",
+    "HAS_SCHEME",
+    "Three Days Training on seed production technology"
+  ],
+  [
+    "Three Days Training on seed production technology",
+    "OFFERS_BENEFITS",
+    "50% cost for production of quality Seeds"
+  ],
+  [
+    "Tamil Nadu",
+    "HAS_SCHEME",
+    "Supply of Storage Bin"
+  ],
+  [
+    "Supply of Storage Bin",
+    "OFFERS_BENEFITS",
+    "Rs.3000/- for 20 qtl bin and Rs.1500/- for 10 qtl. bin or 33% cost of bin"
+  ],
+  [
+    "Tamil Nadu",
+    "HAS_SCHEME",
+    "National food security mission rice"
+  ],
+  [
+    "National food security mission rice",
+    "OFFERS_BENEFITS",
+    "Inputs for the Demonstration on improved package of practice @ Rs.2500/- Demo of 0.4 ha or 50% cost whichever is less"
+  ],
+  [
+    "National food security mission rice",
+    "OFFERS_BENEFITS",
+    "Inputs for the Demonstration on SRI @ Rs.3000/- Demo of 0.4 ha or 50% cost whichever is less"
+  ],
+  [
+    "National food security mission rice",
+    "OFFERS_BENEFITS",
+    "Inputs for the Demonstration on Hybrid rice technology @ Rs.3000/- demo of 0.4 ha or 50% cost whichever is less"
+  ],
+  [
+    "National food security mission rice",
+    "OFFERS_BENEFITS",
+    "Production incentive Hybrid rice seeds @ Rs.1000/-qtl"
+  ],
+  [
+    "National food security mission rice",
+    "OFFERS_BENEFITS",
+    "Distribution subsidy of Hybrid rice seeds @ Rs.2000/-qtl or 50% cost whichever is less"
+  ],
+  [
+    "National food security mission rice",
+    "OFFERS_BENEFITS",
+    "Incentives for Micro Nutrients @ Rs.500/-ha or 50% cost whichever is less"
+  ],
+  [
+    "National food security mission rice",
+    "OFFERS_BENEFITS",
+    "Incentives for Conoweeder and other Farm Implements @ Rs.3000/- implement per farmer or 50% cost whichever is less"
+  ],
+  [
+    "National food security mission rice",
+    "OFFERS_BENEFITS",
+    "Plant Protection Chemicals and Bio-Pesticides @ of 50% subsidy or Rs.500/- ha whichever is less"
+  ],
+  [
+    "National food security mission rice",
+    "OFFERS_BENEFITS",
+    "Distribution of Transplanter at Rs.70,000/-(or) 50% cost whichever is less"
+  ],
+  [
+    "National food security mission rice",
+    "ELIGIBILITY",
+    "All farmers in the National Food Security Mission Rice districts"
+  ],
+  [
+    "National food security mission rice",
+    "ELIGIBILITY",
+    "33% of the allocation to SF / MF / Women farmers"
+  ],
+  [
+    "National food security mission rice",
+    "ELIGIBILITY",
+    "16% of the total allocation to SC farmers"
+  ],
+  [
+    "National food security mission rice",
+    "ELIGIBILITY",
+    "8% to ST farmers"
+  ],
+  [
+    "National food security mission rice",
+    "ELIGIBILITY",
+    "Assistance limited to five hectare per farmer"
+  ],
+  [
+    "Tamil Nadu",
+    "HAS_SCHEME",
+    "Agricultural Mechanisation Programme"
+  ],
+  [
+    "Agricultural Mechanisation Programme",
+    "OFFERS_BENEFITS",
+    "25% of the cost of machinery / implements or the ceiling limit prescribed by Government of India for each machinery / implement, whichever is less"
+  ],
+  [
+    "Agricultural Mechanisation Programme",
+    "CONTACT",
+    "Assistant Executive Engineer, AED in the Revenue Division. Executive Engineer, AED in the District. Superintending Engineer, AED in the Region. Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35. Phone 2435 2686 , 2435 2622"
+  ],
+  [
+    "Tamil Nadu",
+    "HAS_SCHEME",
+    "Land Development Scheme Area of operation"
+  ],
+  [
+    "Land Development Scheme Area of operation",
+    "OFFERS_BENEFITS",
+    "Agricultural Engineering Department hires out machinery to farmers as per Government approved hire charges"
+  ],
+  [
+    "Land Development Scheme Area of operation",
+    "ELIGIBILITY",
+    "Farmers of all categories"
+  ],
+  [
+    "Land Development Scheme Area of operation",
+    "CONTACT",
+    "Assistant Executive Engineer, AED in the Revenue Division. Executive Engineer, AED in District. Superintending Engineer, AED in the Region. Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35. Phone 2435 2686 , 2435 2622"
+  ],
+  [
+    "Tamil Nadu",
+    "HAS_SCHEME",
+    "National Agriculture Development Programme (NADP)"
+  ],
+  [
+    "National Agriculture Development Programme (NADP)",
+    "OFFERS_BENEFITS",
+    "50% subsidy assistance for purchasing newly developed agricultural implements and 25% subsidy for conventional machinery"
+  ],
+  [
+    "Tamil Nadu",
+    "HAS_SCHEME",
+    "Rain Water Harvesting and Runoff Management Programme"
+  ],
+  [
+    "Rain Water Harvesting and Runoff Management Programme",
+    "OFFERS_BENEFITS",
+    "100% grant on community lands with 10% beneficiary contribution"
+  ],
+  [
+    "Tamil Nadu",
+    "HAS_SCHEME",
+    "NABARD assisted Rain Water Harvesting Programme"
+  ],
+  [
+    "NABARD assisted Rain Water Harvesting Programme",
+    "OFFERS_BENEFITS",
+    "100% grant on community lands with 10% beneficiary contribution"
+  ],
+  [
+    "Tamil Nadu",
+    "HAS_SCHEME",
+    "Replacement of old Pumpsets with new Pumpsets"
+  ],
+  [
+    "Replacement of old Pumpsets with new Pumpsets",
+    "OFFERS_BENEFITS",
+    "Subsidy based on pump set capacity for SC/ST and other farmers"
+  ],
+  [
+    "Replacement of old Pumpsets with new Pumpsets",
+    "ELIGIBILITY",
+    "Farmers having agricultural wells with old, inefficient electrical pump sets in all districts of Tamil Nadu (except Chennai)"
+  ],
+  [
+    "Replacement of old Pumpsets with new Pumpsets",
+    "CONTACT",
+    "Assistant Executive Engineer, AED in the Revenue Division. Executive Engineer, AED in the District. Superintending Engineer, AED in the Region. Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35. Phone 2435 2686, 2435 2622"
+  ],
+  [
+    "Tamil Nadu",
+    "HAS_SCHEME",
+    "Pump sets below 5 HP"
+  ],
+  [
+    "Pump sets below 5 HP",
+    "OFFERS_BENEFITS",
+    "Subsidy of Rs.3500 or 50% of the cost of the pump set Whichever is less"
+  ],
+  [
+    "Tamil Nadu",
+    "HAS_SCHEME",
+    "Pump sets of 5 HP & above"
+  ],
+  [
+    "Pump sets of 5 HP & above",
+    "OFFERS_BENEFITS",
+    "Subsidy of Rs.6000 or 50% of the cost of the pump set Whichever is less"
+  ],
+  [
+    "Tamil Nadu",
+    "HAS_SCHEME",
+    "Cost of renewal of panel and other electrical accessories"
+  ],
+  [
+    "Cost of renewal of panel and other electrical accessories",
+    "OFFERS_BENEFITS",
+    "Subsidy of Rs.1500 or 50% of the cost of panel Whichever is less"
+  ],
+  [
+    "Tamil Nadu",
+    "HAS_SCHEME",
+    "Promoting SRI in 40000 Ha."
+  ],
+  [
+    "Promoting SRI in 40000 Ha.",
+    "OFFERS_BENEFITS",
+    "Supply of seeds and other key inputs @ Rs.800/- per ha"
+  ],
+  [
+    "Promoting SRI in 40000 Ha.",
+    "OFFERS_BENEFITS",
+    "Supply of Conoweeder and Marker @ Rs.2200/- per ha"
+  ],
+  [
+    "Promoting SRI in 40000 Ha.",
+    "OFFERS_BENEFITS",
+    "Distribution of Conoweeder and Marker to 3000 Women Self Help Groups"
+  ],
+  [
+    "Promoting SRI in 40000 Ha.",
+    "OFFERS_BENEFITS",
+    "Supply of 5 Conoweeders and one Marker @ Rs.7400/- per women group at free of cost"
+  ],
+  [
+    "Tamil Nadu",
+    "ELIGIBILITY",
+    "The farmers having agricultural wells with old, inefficient Electrical pump sets in all the districts of Tamil Nadu (except Chennai)"
+  ],
+  [
+    "Tamil Nadu",
+    "CONTACT",
+    "Assistant Executive Engineer, AED in the Revenue Division. Executive Engineer, AED in the District. Superintending Engineer, AED in the Region. Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35. Phone 2435 2686, 2435 2622"
+  ],
+  [
+    "Kerala",
+    "HAS_SCHEME",
+    "Crop Insurance Scheme"
+  ],
+  [
+    "Crop Insurance Scheme",
+    "OFFERS_BENEFITS",
+    "Coverage for 25 major crops grown in the state"
+  ],
+  [
+    "Crop Insurance Scheme",
+    "ELIGIBILITY",
+    "Any farmer"
+  ],
+  [
+    "Crop Insurance Scheme",
+    "CONTACT",
+    "By contacting the Agriculture department and local self government institutions"
+  ],
+  [
+    "Kerala",
+    "HAS_SCHEME",
+    "National Agricultural Insurance Scheme (NAIS)"
+  ],
+  [
+    "National Agricultural Insurance Scheme (NAIS)",
+    "OFFERS_BENEFITS",
+    "Subsidy for production risk faced by the agricultural sector"
+  ],
+  [
+    "National Agricultural Insurance Scheme (NAIS)",
+    "ELIGIBILITY",
+    "A Farmer dealing with the farming of paddy, banana, tapioca, ginger, turmeric and pineapple"
+  ],
+  [
+    "National Agricultural Insurance Scheme (NAIS)",
+    "CONTACT",
+    "By contacting the Agriculture department, local self government institutions"
+  ],
+  [
+    "Kerala",
+    "HAS_SCHEME",
+    "Coconut Crop Insurance Scheme"
+  ],
+  [
+    "Coconut Crop Insurance Scheme",
+    "OFFERS_BENEFITS",
+    "Subsidy"
+  ],
+  [
+    "Coconut Crop Insurance Scheme",
+    "ELIGIBILITY",
+    "A Farmer dealing with the farming of paddy, banana, tapioca, ginger, turmeric and pineapple"
+  ],
+  [
+    "Coconut Crop Insurance Scheme",
+    "CONTACT_HOW_TO_APPLY",
+    "By contacting the Agriculture department, local self government institutions"
+  ],
+  [
+    "Kerala",
+    "HAS_SCHEME",
+    "Schemes for Integrated Pest Management System"
+  ],
+  [
+    "Schemes for Integrated Pest Management System",
+    "OFFERS_BENEFITS",
+    "Material"
+  ],
+  [
+    "Schemes for Integrated Pest Management System",
+    "ELIGIBILITY",
+    "Any farmer."
+  ],
+  [
+    "Schemes for Integrated Pest Management System",
+    "CONTACT_HOW_TO_APPLY",
+    "By contacting the Department of Agriculture, and the concerned Panchayat."
+  ],
+  [
+    "Kerala",
+    "HAS_SCHEME",
+    "Sustainable Development of Rice Based Farming System"
+  ],
+  [
+    "Sustainable Development of Rice Based Farming System",
+    "OFFERS_BENEFITS",
+    "Material, Subsidy"
+  ],
+  [
+    "Sustainable Development of Rice Based Farming System",
+    "ELIGIBILITY",
+    "Any farmer engaged in cultivation of rice."
+  ],
+  [
+    "Sustainable Development of Rice Based Farming System",
+    "CONTACT_HOW_TO_APPLY",
+    "Through Agriculture Department, Local Self Government Institutions"
+  ],
+  [
+    "Kerala",
+    "HAS_SCHEME",
+    "Rashtriya Krishi Vikas Yojana (RKVY)"
+  ],
+  [
+    "Rashtriya Krishi Vikas Yojana (RKVY)",
+    "OFFERS_BENEFITS",
+    "Incentives to the State for increasing agriculture sector"
+  ],
+  [
+    "Rashtriya Krishi Vikas Yojana (RKVY)",
+    "ELIGIBILITY",
+    "Not specified"
+  ],
+  [
+    "Rashtriya Krishi Vikas Yojana (RKVY)",
+    "CONTACT_HOW_TO_APPLY",
+    "Not specified"
+  ],
+  [
+    "Kerala",
+    "HAS_SCHEME",
+    "Rashtriya Krishi Vikas Yojana (RKVY)"
+  ],
+  [
+    "Rashtriya Krishi Vikas Yojana (RKVY)",
+    "OFFERS_BENEFITS",
+    "Incentives for increasing public investment in agriculture"
+  ],
+  [
+    "Rashtriya Krishi Vikas Yojana (RKVY)",
+    "OFFERS_BENEFITS",
+    "Material, Loan, Subsidy"
+  ],
+  [
+    "Rashtriya Krishi Vikas Yojana (RKVY)",
+    "ELIGIBILITY",
+    "Agriculture plans prepared by the Department of Agriculture"
+  ],
+  [
+    "Rashtriya Krishi Vikas Yojana (RKVY)",
+    "CONTACT_HOW_TO_APPLY",
+    "Through the Agriculture Department and Local Self Governments"
+  ],
+  [
+    "Karnataka",
+    "HAS_SCHEME",
+    "Rashtriya Krishi Vikas Yojana (RKVY)"
+  ],
+  [
+    "Rashtriya Krishi Vikas Yojana (RKVY)",
+    "CONTACT_HOW_TO_APPLY",
+    "Contact Ministry of Agriculture or concerned State Agriculture Departments"
+  ],
+  [
+    "Karnataka",
+    "HAS_SCHEME",
+    "National Agricultural Insurance Scheme (NAIS)"
+  ],
+  [
+    "National Agricultural Insurance Scheme (NAIS)",
+    "OFFERS_BENEFITS",
+    "Insurance coverage and financial support to farmers"
+  ],
+  [
+    "National Agricultural Insurance Scheme (NAIS)",
+    "ELIGIBILITY",
+    "Farmers affected by natural calamities, pests, and diseases"
+  ],
+  [
+    "National Agricultural Insurance Scheme (NAIS)",
+    "CONTACT_HOW_TO_APPLY",
+    "Contact the Department of Agriculture and Cooperation or local self government institutions"
+  ],
+  [
+    "Karnataka",
+    "HAS_SCHEME",
+    "Minikit Programme for Rice"
+  ],
+  [
+    "Minikit Programme for Rice",
+    "OFFERS_BENEFITS",
+    "Increased productivity through high yielding varieties"
+  ],
+  [
+    "Minikit Programme for Rice",
+    "CONTACT_HOW_TO_APPLY",
+    "Benefits reach farmers through State Departments of Agriculture"
+  ],
+  [
+    "Karnataka",
+    "HAS_SCHEME",
+    "Promotion of Integrated Pest Management"
+  ],
+  [
+    "Promotion of Integrated Pest Management",
+    "CONTACT_HOW_TO_APPLY",
+    "Contact the Plant Protection Adviser Directorate of Plant Protection, Quarantine & Storage"
+  ],
+  [
+    "Karnataka",
+    "HAS_SCHEME",
+    "Gramin Bhandaran Yojna"
+  ],
+  [
+    "Central Government",
+    "HAS_SCHEME",
+    "Institutional Credit Facilities"
+  ],
+  [
+    "Institutional Credit Facilities",
+    "OFFERS_BENEFITS",
+    "Adequate and timely credit support to farmers"
+  ],
+  [
+    "CropLoan",
+    "OFFERS_BENEFITS",
+    "To meet cultivation expenses for various crops as short-term loan"
+  ],
+  [
+    "CropLoan",
+    "ELIGIBILITY",
+    "All categories of farmers"
+  ],
+  [
+    "Produce Marketing Loan",
+    "OFFERS_BENEFITS",
+    "Helps farmers to store produce on their own to avoid distress sale"
+  ],
+  [
+    "Produce Marketing Loan",
+    "ELIGIBILITY",
+    "All categories of farmers"
+  ],
+  [
+    "Kisan Credit Card Scheme (KCCS)",
+    "OFFERS_BENEFITS",
+    "Provides running account facilities to farmers"
+  ],
+  [
+    "Kisan Credit Card Scheme (KCCS)",
+    "ELIGIBILITY",
+    "All agriculture clients having good track record for the last two years"
+  ],
+  [
+    "Agricultural Term Loan",
+    "OFFERS_BENEFITS",
+    "To create assets facilitating crop production/income generation"
+  ],
+  [
+    "Agricultural Term Loan",
+    "ELIGIBILITY",
+    "All categories of farmers (small/medium and agricultural labourers)"
+  ],
+  [
+    "Central Government",
+    "HAS_SCHEME",
+    "Integrated Cereal Development Programme (ICDP)-Rice"
+  ],
+  [
+    "Integrated Cereal Development Programme (ICDP)-Rice",
+    "OFFERS_BENEFITS",
+    "100% central funding"
+  ],
+  [
+    "Central Government",
+    "HAS_SCHEME",
+    "Integrated Cereal Development Programme (ICDP)-Rice"
+  ],
+  [
+    "Integrated Cereal Development Programme (ICDP)-Rice",
+    "OFFERS_BENEFITS",
+    "Subsidy on various components including agriculture implements such as Plant Protection Equipments"
+  ],
+  [
+    "Integrated Cereal Development Programme (ICDP)-Rice",
+    "ELIGIBILITY",
+    "All Categories of Farmers"
+  ],
+  [
+    "Integrated Cereal Development Programme (ICDP)-Rice",
+    "HOW_TO_APPLY",
+    "Selection of beneficiaries to be done through recommendation of District Agriculture Officer"
+  ],
+  [
+    "Central Government",
+    "HAS_SCHEME",
+    "Minikit Programme for Rice"
+  ],
+  [
+    "Minikit Programme for Rice",
+    "OFFERS_BENEFITS",
+    "Increase the productivity by popularising the use of newly released hybrid/high yielding varieties"
+  ],
+  [
+    "Minikit Programme for Rice",
+    "ELIGIBILITY",
+    "All states are eligible to avail this scheme"
+  ],
+  [
+    "Minikit Programme for Rice",
+    "HOW_TO_APPLY",
+    "The benefits of the scheme reach the farmers through State Departments of Agriculture"
+  ],
+  [
+    "Central Government",
+    "HAS_SCHEME",
+    "Minimum support price scheme"
+  ],
+  [
+    "Minimum support price scheme",
+    "OFFERS_BENEFITS",
+    "Ensures farmers a minimum support price"
+  ],
+  [
+    "Central Government",
+    "HAS_SCHEME",
+    "National Agricultural Insurance Scheme (NAIS)"
+  ],
+  [
+    "National Agricultural Insurance Scheme (NAIS)",
+    "OFFERS_BENEFITS",
+    "Provides insurance coverage and financial support to farmers in the event of crop failure"
+  ],
+  [
+    "National Agricultural Insurance Scheme (NAIS)",
+    "ELIGIBILITY",
+    "Available to all farmers loanee and non-loanee both irrespective of the size of their holding"
+  ],
+  [
+    "National Agricultural Insurance Scheme (NAIS)",
+    "HOW_TO_APPLY",
+    "General Insurance Corporation of India (GIC) is the Implementing Agency"
+  ]
+]

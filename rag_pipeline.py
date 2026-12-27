@@ -4,12 +4,14 @@ from dotenv import load_dotenv
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_openai import OpenAIEmbeddings, ChatOpenAI
 from langchain_community.vectorstores import FAISS
+import json
 
 # Load API key from .env
 load_dotenv()
 
 MD_FILE = "schemes.md"
 FAISS_INDEX_DIR = "faiss_index"
+KG_CACHE_FILE = "knowledge_graph.json"
 
 
 def build_or_load_vectorstore():
@@ -25,8 +27,8 @@ def build_or_load_vectorstore():
         text = f.read()
 
     splitter = RecursiveCharacterTextSplitter(
-        chunk_size=1000,
-        chunk_overlap=150,
+        chunk_size=4000,
+        chunk_overlap=400,
         separators=["\n\n", "\n", "|", " "],
     )
     chunks = splitter.split_text(text)
@@ -37,76 +39,91 @@ def build_or_load_vectorstore():
 
 
 def build_knowledge_graph():
-    """Builds a structured NetworkX Knowledge Graph for key TNAU Paddy Schemes."""
+    """Dynamically extracts Knowledge Graph triples from schemes.md using LLM and caches them locally."""
     G = nx.DiGraph()
 
-    # Entities and relationships derived directly from schemes.md
-    triples = [
-        # Seed Multiplication Scheme of Paddy
-        ("Seed Multiplication Scheme of Paddy", "OFFERS_SUBSIDY", "Premium Rs.2/- per kg for Certified class seeds"),
-        ("Seed Multiplication Scheme of Paddy", "ELIGIBILITY", "Farmers producing and supplying seeds to Dept of Agriculture on contract basis; preference to farm women groups and FIGs"),
-        ("Seed Multiplication Scheme of Paddy", "CONTACT_OFFICER", "Assistant Agricultural Officer (Village) / Assistant Seed Officer (Block) / ADA (Block) / Joint Director of Agriculture (District)"),
+    if os.path.exists(KG_CACHE_FILE):
+        with open(KG_CACHE_FILE, "r", encoding="utf-8") as f:
+            triples = json.load(f)
+        for src, rel, dst in triples:
+            G.add_edge(src, dst, relation=rel)
+        return G
 
-        # Cereals Development Programme - Paddy
-        ("Quality Seed Distribution (Seed Village Concept)", "OFFERS_SUBSIDY", "Rs.5 per kg of paddy seeds or 50% cost whichever is less"),
-        ("Quality Seed Distribution (Seed Village Concept)", "ELIGIBILITY", "All farmers; preference to Small/Marginal women farmers; 30% allocation to SC/ST"),
-        ("Quality Seed Distribution (Seed Village Concept)", "CONTACT_OFFICER", "Assistant Agricultural Officer at Village Level"),
+    with open(MD_FILE, "r", encoding="utf-8") as f:
+        text = f.read()
 
-        ("Demonstrations on SRI (Macro Management)", "OFFERS_SUBSIDY", "Rs.3000 per demonstration of 0.4 Ha (seed, conoweeder, marker, bio-fertilizers, micronutrients)"),
-        ("Demonstrations on SRI (Macro Management)", "ELIGIBILITY", "All districts except Chennai, Nilgiris, Nagapattinam, Tiruvarur, Sivagangai, Ramanathapuram, Pudukkottai"),
-        ("Demonstrations on SRI (Macro Management)", "CONTACT_OFFICER", "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer (Block)"),
+    llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
 
-        # IAMWARM
-        ("IAMWARM", "OFFERS_SUBSIDY", "Paddy SRI (1 ha) 100% subsidy or Rs.6,000/-"),
-        ("IAMWARM", "ELIGIBILITY", "All farmers through Water Users' Association (Phase I, II, III)"),
-        ("IAMWARM", "CONTACT_OFFICER", "Assistant Agricultural Officer (Village) / Joint Director of Agriculture (District)"),
+    splitter = RecursiveCharacterTextSplitter(chunk_size=5000, chunk_overlap=1000)
+    chunks = splitter.split_text(text)
 
-        # Seed Village Scheme
-        ("Seed Village Scheme", "OFFERS_SUBSIDY", "Foundation/Certified seeds at 50% cost; Storage bin Rs.3000 (20 qtl) or Rs.1500 (10 qtl) / 33% cost"),
-        ("Seed Village Scheme", "ELIGIBILITY", "Farmers willing to produce quality seeds for own use and distribution"),
-        ("Seed Village Scheme", "CONTACT_OFFICER", "Assistant Agricultural Officer (Village) / ADA (Block) / Joint Director (District)"),
+    all_triples = []
 
-        # NFSM Rice
-        ("NFSM Rice", "OFFERS_SUBSIDY", "Transplanter Rs.70,000 or 50% cost; Conoweeder Rs.3000; SRI demo Rs.3000; Hybrid rice seed subsidy Rs.2000/qtl"),
-        ("NFSM Rice", "ELIGIBILITY", "Nagapattinam, Pudukkottai, Ramnad, Sivaganga, Tiruvarur districts; max 5 ha per farmer; 33% SF/MF/Women, 16% SC, 8% ST"),
-        ("NFSM Rice", "CONTACT_OFFICER", "Assistant Agricultural Officer (Village) / ADA (Block) / Joint Director of Agriculture (District)"),
+    for chunk in chunks:
+        prompt = f"""Extract all agricultural scheme relationships from the text below as a JSON array of triples.
+Each triple MUST be a list of exactly 3 strings: [Subject, Relation, Object].
+IMPORTANT: Whenever a state heading (like Tamil Nadu, Kerala, Karnataka, or Central Government) appears, link EVERY scheme under it using ["StateName", "HAS_SCHEME", "SchemeName"].
+Also extract: Offers/Subsidy/Benefits, Eligibility, Contact/How to Apply.
+Return ONLY valid JSON array, with no markdown fences (```json) or extra text.
 
-        # Farm Mechanisation
-        ("Agricultural Mechanisation Programme", "OFFERS_SUBSIDY", "25% of cost of machinery/implements (Tractors, Power Tillers, Transplanters, Reapers) or GoI ceiling"),
-        ("Agricultural Mechanisation Programme", "ELIGIBILITY", "All districts except Chennai"),
-        ("Agricultural Mechanisation Programme", "CONTACT_OFFICER", "Assistant Executive Engineer, AED / Executive Engineer, AED / Chief Engineer, AED Chennai"),
+Example format:
+[
+  ["Karnataka", "HAS_SCHEME", "Pledge Loan Scheme"],
+  ["Pledge Loan Scheme", "OFFERS_BENEFITS", "Loans up to Rs. 50,000 or 60% of produce value"]
+]
 
-        ("Replacement of Old Pumpsets", "OFFERS_SUBSIDY", "Below 5HP: Rs.3500/50% (SC/ST), Rs.2500/25% (Others); 5HP+: Rs.6000/50% (SC/ST), Rs.5000/25% (Others)"),
-        ("Replacement of Old Pumpsets", "ELIGIBILITY", "Farmers with old inefficient electrical pumpsets in all districts except Chennai"),
-        ("Replacement of Old Pumpsets", "CONTACT_OFFICER", "Assistant Executive Engineer, AED / Executive Engineer, AED"),
+Text:
+{chunk}"""
 
-        # Central Schemes
-        ("Kisan Credit Card Scheme (KCCS)", "OFFERS_SUBSIDY", "Min credit limit Rs.3000; valid 3 years; insurance Rs.50,000 (death) / Rs.25,000 (disability)"),
-        ("Kisan Credit Card Scheme (KCCS)", "ELIGIBILITY", "Agriculture clients with good track record for the last two years"),
+        response = llm.invoke(prompt).content.strip()
 
-        ("NAIS (National Agricultural Insurance Scheme)", "OFFERS_SUBSIDY", "50% premium subsidy for small and marginal farmers"),
-        ("NAIS (National Agricultural Insurance Scheme)", "ELIGIBILITY", "All loanee and non-loanee farmers regardless of holding size"),
-        ("NAIS (National Agricultural Insurance Scheme)", "CONTACT_OFFICER", "General Insurance Corporation of India (GIC)"),
-    ]
+        
+        if response.startswith("```"):
+            response = response.replace("```json", "").replace("```", "").strip()
 
-    for src, rel, dst in triples:
+        try:
+            triples = json.loads(response)
+            for item in triples:
+                if isinstance(item, list) and len(item) == 3:
+                    all_triples.append([str(item[0]), str(item[1]), str(item[2])])
+        except json.JSONDecodeError:
+            continue
+
+    
+    with open(KG_CACHE_FILE, "w", encoding="utf-8") as f:
+        json.dump(all_triples, f, indent=2, ensure_ascii=False)
+
+    for src, rel, dst in all_triples:
         G.add_edge(src, dst, relation=rel)
 
     return G
 
 def query_knowledge_graph(G, query: str):
-    """Simple keyword-based subgraph retrieval from the Knowledge Graph."""
-    query_words = {w.lower() for w in query.split() if len(w) > 2}
-    matched_triples = []
+    """Keyword-based subgraph retrieval with 1-hop expansion for scheme details."""
+    stop_words = {"the", "and", "for", "with", "about", "what", "are", "how", "list", "scheme", "schemes", "paddy", "agriculture", "agricultural"}
+    query_words = {w.lower().strip("?.,'\"") for w in query.split() if len(w) > 2}
+    specific_words = query_words - stop_words
+    search_words = specific_words if specific_words else query_words
 
+    matched_triples = []
+    matched_schemes = set()
+
+    
     for u, v, data in G.edges(data=True):
         rel = data.get("relation", "")
         combined = f"{u} {rel} {v}".lower()
-        if any(word in combined for word in query_words):
+        if any(word in combined for word in search_words):
+            matched_triples.append(f"[{u}] --({rel})--> [{v}]")
+            if rel == "HAS_SCHEME":
+                matched_schemes.add(v)
+
+    
+    for scheme in matched_schemes:
+        for u, v, data in G.edges(scheme, data=True):
+            rel = data.get("relation", "")
             matched_triples.append(f"[{u}] --({rel})--> [{v}]")
 
-    # Remove duplicates while preserving order
-    return list(dict.fromkeys(matched_triples))[:12]
+    return list(dict.fromkeys(matched_triples))[:60]
 
 def translate_to_english_for_search(llm, query: str) -> str:
     """Translates non-English queries to English for accurate Vector & KG retrieval."""
@@ -134,7 +151,7 @@ def run_hybrid_rag(query: str, use_vector: bool = True, use_kg: bool = True):
 
     if use_vector:
         vectorstore = build_or_load_vectorstore()
-        docs = vectorstore.similarity_search(search_query, k=3)
+        docs = vectorstore.similarity_search(search_query, k=5)
         vector_docs = [doc.page_content for doc in docs]
 
     if use_kg:
@@ -155,17 +172,19 @@ def run_hybrid_rag(query: str, use_vector: bool = True, use_kg: bool = True):
         "\n\n".join(context_parts) if context_parts else "No retrieval context enabled."
     )
 
-    # 2. Reply in the exact language the user asked in
-    prompt = f"""You are a helpful assistant answering questions about Tamil Nadu Agricultural (Paddy) Schemes based strictly on the provided context.
+# 2. Reply in the exact language the user asked in
+    prompt = f"""You are a helpful assistant answering questions about Agricultural (Paddy) Schemes across Tamil Nadu, Kerala, Karnataka, and Central Government based strictly on the provided context from the TNAU Agritech portal.
 If the answer is not in the context, say clearly that you could not find that information in the TNAU schemes data.
-IMPORTANT: Always reply in the SAME LANGUAGE as the User Question (if the user asks in Tamil, answer completely in natural Tamil; if in English, answer in English).
+IMPORTANT:
+1. Always reply in the SAME LANGUAGE as the User Question (if the user asks in Tamil, answer completely in natural Tamil; if in English, answer in English).
+2. When the user asks for schemes in a state or category, list ALL schemes mentioned in the Knowledge Graph triples and Vector Context — even if a scheme only has its name listed without full subsidy, eligibility, or contact details. Do NOT omit any scheme.
 
 Context:
 {full_context}
 
 User Question: {query}
 
-Answer concisely and clearly with exact subsidy figures, eligibility, and officers when available."""
+Answer completely and clearly with exact subsidy figures, eligibility, and contact officers when available."""
 
     response = llm.invoke(prompt)
     return {
