@@ -1,5 +1,8 @@
 import streamlit as st
-from rag_pipeline import run_hybrid_rag
+import os
+import requests
+
+BACKEND_URL = os.getenv("BACKEND_URL", "http://tnau-backend:8000/ask")
 
 st.set_page_config(
     page_title="TN Agri Schemes Hybrid RAG Chatbot",
@@ -61,8 +64,18 @@ if prompt := st.chat_input("Ask about Tamil Nadu Paddy Schemes..."):
             st.warning("Please enable at least one retrieval source (Vector RAG or Knowledge Graph) in the sidebar.")
         else:
             with st.spinner("Searching schemes with Hybrid RAG..."):
-                result = run_hybrid_rag(prompt, use_vector=use_vector, use_kg=use_kg)
-
+                try:
+                 response = requests.post(
+                     BACKEND_URL,
+                     json={"query": prompt, "use_vector": use_vector, "use_kg": use_kg},
+                     timeout=60,
+                 )
+                 response.raise_for_status()
+                 result = response.json()
+                except requests.exceptions.RequestException as e:
+                  st.error(f"Backend API error: {e}")
+                  st.stop()
+             
             st.markdown(result["answer"])
 
             col1, col2 = st.columns(2)

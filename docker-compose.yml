@@ -1,0 +1,31 @@
+name: tnau-hybrid-rag
+
+services:
+  tnau-backend:
+    build: ./backend
+    image: tnau-rag-backend:latest
+    container_name: tnau-rag-backend
+    env_file:
+      - .env
+    ports:
+      - "8002:8000"
+    volumes:
+      - tnau_faiss_data:/app/faiss_index
+      - tnau_kg_data:/app/data
+    restart: unless-stopped
+
+  tnau-frontend:
+    build: ./frontend
+    image: tnau-rag-frontend:latest
+    container_name: tnau-rag-frontend
+    environment:
+      - BACKEND_URL=http://tnau-backend:8000/ask
+    ports:
+      - "8502:8501"
+    depends_on:
+      - tnau-backend
+    restart: unless-stopped
+
+volumes:
+  tnau_faiss_data:
+  tnau_kg_data:

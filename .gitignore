@@ -9,7 +9,7 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Generated FAISS vector index (தேவைப்பட்டால் மீள்உருவாக்கம் செய்யலாம்)
+# Generated FAISS vector index
 faiss_index/
 
 # VS Code & OS temporary files
