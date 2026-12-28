@@ -18,7 +18,7 @@ def build_or_load_vectorstore():
     """Creates or loads a FAISS vector store from schemes.md."""
     embeddings = OpenAIEmbeddings(model="text-embedding-3-small")
 
-    if os.path.exists(FAISS_INDEX_DIR):
+    if os.path.exists(os.path.join("faiss_index", "index.faiss")):
         return FAISS.load_local(
             FAISS_INDEX_DIR, embeddings, allow_dangerous_deserialization=True
         )
